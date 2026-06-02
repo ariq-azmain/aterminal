@@ -1,0 +1,46 @@
+{
+  "vfs": {
+    "type": "directory",
+    "name": "/",
+    "owner": "user",
+    "group": "user",
+    "mode": 493,
+    "ctime": "2026-06-01T07:26:01.189Z",
+    "mtime": "2026-06-01T07:26:01.189Z",
+    "children": {
+      "home": {
+        "type": "directory",
+        "name": "home",
+        "owner": "user",
+        "group": "user",
+        "mode": 493,
+        "ctime": "2026-06-01T07:26:01.189Z",
+        "mtime": "2026-06-01T07:26:01.189Z",
+        "children": {
+          "user": {
+            "type": "directory",
+            "name": "user",
+            "owner": "user",
+            "group": "user",
+            "mode": 493,
+            "ctime": "2026-06-01T07:26:01.189Z",
+            "mtime": "2026-06-01T07:26:01.189Z",
+            "children": {
+              "Documents": {
+                "type": "directory",
+                "name": "Documents",
+                "owner": "user",
+                "group": "user",
+                "mode": 493,
+                "ctime": "2026-06-01T07:26:01.189Z",
+                "mtime": "2026-06-01T07:26:01.189Z",
+                "children": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "cwd": "/home/user"
+}

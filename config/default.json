@@ -1,0 +1,17 @@
+{
+    "dataPath": "./data/state.json",
+    "configPath": "./data/config.json",
+    "promptFormat": "{user}@{host}:{cwd}$ ",
+    "autoSaveIntervalMs": 30000,
+    "maxHistorySize": 1000,
+    "colors": {
+        "prompt": "green",
+        "error": "red",
+        "warning": "yellow",
+        "info": "blue"
+    },
+    "defaultPermissions": {
+        "directory": "755",
+        "file": "644"
+    }
+}
